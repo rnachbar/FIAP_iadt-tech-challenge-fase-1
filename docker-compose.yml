@@ -1,0 +1,15 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        APP_UID: ${APP_UID:-1000}
+        APP_GID: ${APP_GID:-1000}
+    init: true
+    ports:
+      # Acessível apenas na própria máquina
+      - "127.0.0.1:${JUPYTER_PORT:-8888}:8888"
+    volumes:
+      - .:/app
+      # Dados originais em somente leitura
+      - ./data/raw:/app/data/raw:ro
