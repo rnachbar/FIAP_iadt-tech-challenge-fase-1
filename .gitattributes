@@ -1,0 +1,8 @@
+# Quebras de linha LF em todos os sistemas (evita erros no Docker em Windows)
+* text=auto eol=lf
+
+# Dados originais: o git nunca converte o conteúdo
+data/raw/** -text
+
+*.pdf binary
+*.png binary
