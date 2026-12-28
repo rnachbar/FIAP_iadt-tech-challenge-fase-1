@@ -51,6 +51,7 @@ A base tem ausentes disfarçados, como colesterol igual a 0 em 172 linhas. Os de
 ├── notebooks/
 │   └── 00_ambiente.ipynb         # verificação do ambiente
 ├── reports/
+│   ├── analise-exploratoria.pdf  # primeira análise dos dados
 │   └── figures/                  # gráficos gerados
 │       └── .gitkeep
 ├── src/
