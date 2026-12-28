@@ -29,11 +29,11 @@ Projeto de classificação de doença cardíaca (Tech Challenge Fase 1, Pós Tec
 
 ## Fluxo de git
 
-- `main` e `dev` são protegidas e só aceitam alterações via Pull Request.
-- Nunca faça commit nem push direto em `main` ou `dev`, nem push direto em `release/*`.
-- Toda implementação começa em uma branch nova, criada a partir da release mais recente em andamento (ex.: `release/v1.0.0`). Se não houver release em andamento, ela sai da `main`.
-- Nome da branch em inglês, minúsculas e com hífen, com prefixo `feature/`, `bugfix/`, `release/` ou `refactor/` (ex.: `feature/initial-setup`).
-- Integração, sempre por Pull Request: branch de trabalho → `release/*` → `dev` → `main`.
+- As branches fixas são `main` e `dev`. Nunca faça commit direto nelas.
+- Toda implementação começa em uma branch nova, criada a partir da `dev` atualizada.
+- A branch de trabalho entra na `dev` por Pull Request ou merge.
+- A `main` só recebe Pull Request vindo da `dev`. Nunca faça merge local nem push nela.
+- Nome da branch em inglês, minúsculas e com hífen, com prefixo `feature/`, `bugfix/` ou `refactor/` (ex.: `feature/initial-setup`).
 - Mensagens de commit e títulos de PR em inglês, no padrão Conventional Commits: `type: short description` ou `type(scope): short description`. Tipos: `feat`, `fix`, `docs`, `chore`, `ci`, `build`, `refactor`, `test` e `style`.
 - Commits pequenos e atômicos, uma mudança lógica por commit. Comite ao fim de cada implementação, sem acumular tudo para o final.
 - Não adicione linha `Co-Authored-By` nem qualquer atribuição automática de ferramenta em commits ou PRs.

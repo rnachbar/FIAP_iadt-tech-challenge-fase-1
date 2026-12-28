@@ -113,18 +113,17 @@ jupyter lab
 
 ## Fluxo de branches e commits
 
-As branches `main` e `dev` são protegidas e só aceitam alterações por Pull Request. Nunca faça commit nem push direto nelas.
+As branches fixas são `main` e `dev`. Nunca faça commit direto nelas.
 
-1. Crie uma branch a partir da release mais recente em andamento (ex.: `release/v1.0.0`). Se não houver release em andamento, use a `main`.
-2. Abra um Pull Request da sua branch para a release.
-3. A release abre Pull Request para a `dev`.
-4. A `dev` abre Pull Request para a `main`.
+1. Crie uma branch a partir da `dev` atualizada.
+2. Integre a sua branch na `dev` por Pull Request ou merge.
+3. Para levar as mudanças à `main`, abra um Pull Request da `dev`. A `main` não recebe alterações de outra forma.
 
 ```
-feature/initial-setup → release/v1.0.0 → dev → main
+feature/initial-setup → dev → main
 ```
 
-**Branches:** nome em inglês, em minúsculas e com hífen, com prefixo `feature/`, `bugfix/`, `release/` ou `refactor/`.
+**Branches:** nome em inglês, em minúsculas e com hífen, com prefixo `feature/`, `bugfix/` ou `refactor/`.
 
 **Commits e títulos de PR:** em inglês, no padrão [Conventional Commits](https://www.conventionalcommits.org/): `type: short description` ou `type(scope): short description`. Os tipos são `feat`, `fix`, `docs`, `chore`, `ci`, `build`, `refactor`, `test` e `style`. Exemplos:
 
