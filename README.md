@@ -2,7 +2,7 @@
 
 Sistema de apoio ao diagnóstico de doença cardíaca com Machine Learning. A partir de dados clínicos e de exames, o modelo classifica se a pessoa tem ou não a doença. **O modelo é só apoio: o médico sempre tem a palavra final.**
 
-> **Situação atual:** etapa 1 concluída (estrutura, Docker e documentação). A análise e os modelos ainda não foram implementados.
+> **Situação atual:** etapas 1 (estrutura, Docker e documentação) e 2 (exploração dos dados) concluídas. O pré-processamento e os modelos ainda não foram implementados.
 
 ## Execução rápida
 
@@ -49,7 +49,8 @@ A base tem ausentes disfarçados, como colesterol igual a 0 em 172 linhas. Os de
 │   ├── enunciado.md              # resumo do enunciado
 │   └── tech_challenge_fase_1.pdf # enunciado original
 ├── notebooks/
-│   └── 00_ambiente.ipynb         # verificação do ambiente
+│   ├── 00_ambiente.ipynb         # verificação do ambiente
+│   └── 01_exploracao.ipynb       # exploração dos dados
 ├── reports/
 │   ├── analise-exploratoria.pdf  # primeira análise dos dados
 │   └── figures/                  # gráficos gerados
@@ -140,7 +141,7 @@ Faça commits pequenos, com uma mudança lógica em cada um.
 | Etapa | Entrega | Responsável | Situação |
 | --- | --- | --- | --- |
 | 1 | Estrutura, Docker e documentação | | Concluída |
-| 2 | Exploração: estatísticas, gráficos, correlação e discussão | | A fazer |
+| 2 | Exploração: estatísticas, gráficos, correlação e discussão | Jaqui | Concluída |
 | 3 | Limpeza, pipeline de pré-processamento e separação entre treino, validação e teste | | A fazer |
 | 4 | Treino e comparação de dois ou mais modelos | | A fazer |
 | 5 | Avaliação com accuracy, recall e F1, e escolha da métrica | | A fazer |
